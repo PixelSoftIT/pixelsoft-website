@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PixleSoft | Digital and Technology Services</title>
+<meta name="claude:search" content="Corporate website for PixleSoft, a digital and technology services company, in white and light blue with a pixel-heart logo. Visitors browse services, case studies, insights, news, careers and partners, search the site and send an enquiry through a contact form. Similar to an IT consultancy or software agency homepage.">
+<meta name="description" content="PixleSoft – digital and technology services">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="icon" type="image/png" href="pixlesoft-mark.png">
+<link rel="canonical" href="https://www.pixlesoft.com/">
+<meta property="og:title" content="PixleSoft | Digital and Technology Services">
+<meta property="og:description" content="PixleSoft – digital and technology services">
+<meta property="og:url" content="https://www.pixlesoft.com/">
+<meta property="og:image" content="https://www.pixlesoft.com/pixlesoft-logo.png">
+<style>
+/* Layout: white page, light-blue bands; pixel-tile motif from the logo (rounded squares) carries through cards, markers and hero field. Deliberately light-only brand site. */
+:root{
+  color-scheme: light;
+  --white:#ffffff;
+  --sky-50:#f3f9fd;
+  --sky-100:#e6f3fb;
+  --sky-200:#cfe7f6;
+  --sky-400:#5fb3e2;
+  --teal:#169389;
+  --teal-600:#0f7d74;
+  --navy:#0e4675;
+  --navy-900:#0a2f50;
+  --lime:#b6f909;
+  --ink:#16324a;
+  --muted:#5a7189;
+  --line:#d6e6f1;
+  --display:"Sora","Segoe UI",system-ui,sans-serif;
+  --body:"Figtree","Helvetica Neue",Arial,sans-serif;
+  --r:14px;
+  --wrap:1200px;
+}
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+img{max-width:100%}
+body{margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--display);color:var(--navy);line-height:1.15;text-wrap:balance;margin:0}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--sky-400);outline-offset:2px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding-inline:24px}
+@media (max-width:600px){.wrap{padding-inline:16px}}
+.eyebrow{font-family:var(--display);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--teal);box-shadow:14px 0 0 var(--sky-400)}
+.eyebrow::before{margin-right:14px}
+.btn{display:inline-flex;align-items:center;gap:10px;border:0;border-radius:999px;padding:12px 22px;font-weight:700;font-family:var(--display);font-size:14px;text-decoration:none;transition:transform .15s,background .15s,color .15s}
+.btn-primary{background:var(--teal);color:var(--white)}
+.btn-primary:hover{background:var(--teal-600);transform:translateY(-1px)}
+.btn-navy{background:var(--navy);color:var(--white)}
+.btn-navy:hover{background:var(--navy-900)}
+.btn-ghost{background:var(--white);color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:var(--white)}
+.link-arrow{font-family:var(--display);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.link-arrow:hover{color:var(--navy)}
+.link-arrow span{transition:transform .15s}
+.link-arrow:hover span{transform:translateX(4px)}
+
+/* ===== Utility bar ===== */
+.utility{background:var(--navy);color:var(--sky-100);font-size:13px}
+.utility .wrap{display:flex;justify-content:flex-end;align-items:center;gap:18px;min-height:36px;flex-wrap:wrap}
+.utility a{text-decoration:none;opacity:.9}
+.utility a:hover{opacity:1;text-decoration:underline}
+.region{position:relative}
+.region>button{background:none;border:0;color:var(--white);display:flex;gap:6px;align-items:center;font-weight:600;font-size:13px;padding:6px 0}
+.region ul{position:absolute;right:0;top:100%;background:var(--white);color:var(--ink);list-style:none;margin:0;padding:6px;border-radius:10px;box-shadow:0 12px 30px rgba(14,70,117,.18);min-width:170px;z-index:60}
+.region li button{width:100%;text-align:left;background:none;border:0;padding:8px 10px;border-radius:6px;font-size:14px;display:flex;justify-content:space-between}
+.region li button:hover,.region li button[aria-current="true"]{background:var(--sky-100);color:var(--navy)}
+
+/* ===== Header ===== */
+header.site{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:20px;min-height:76px}
+.brand img{height:40px;width:auto;display:block}
+nav.main{flex:1;display:flex;justify-content:center}
+nav.main>ul{list-style:none;margin:0;padding:0;display:flex;gap:2px}
+nav.main>ul>li{position:static}
+.nav-btn{background:none;border:0;padding:10px 14px;border-radius:999px;font-weight:600;color:var(--ink);font-size:15px;display:flex;gap:6px;align-items:center;text-decoration:none}
+.nav-btn:hover,.nav-btn[aria-expanded="true"]{background:var(--sky-100);color:var(--navy)}
+.nav-btn svg{transition:transform .2s}
+.nav-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.mega{position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);box-shadow:0 24px 40px rgba(14,70,117,.12)}
+.mega .wrap{display:grid;grid-template-columns:280px 1fr;gap:40px;padding-block:32px}
+.mega-intro h3{font-size:22px;margin-block:8px 10px}
+.mega-intro p{color:var(--muted);font-size:14px;margin-bottom:16px}
+.mega-links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 20px;align-content:start}
+.mega-links a{display:flex;gap:10px;align-items:center;padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:600;color:var(--ink)}
+.mega-links a::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--sky-200);flex:none;transition:background .15s}
+.mega-links a:hover{background:var(--sky-50);color:var(--navy)}
+.mega-links a:hover::before{background:var(--teal)}
+.header-actions{display:flex;gap:10px;align-items:center}
+.icon-btn{width:42px;height:42px;border-radius:50%;border:0;background:var(--sky-100);color:var(--navy);display:grid;place-items:center}
+.icon-btn:hover{background:var(--sky-200)}
+.burger{display:none}
+@media (max-width:1060px){
+  nav.main,.header-actions .btn-challenge{display:none}
+  .burger{display:grid}
+  header.site .wrap{justify-content:space-between}
+}
+
+/* ===== Mobile drawer ===== */
+.drawer{position:fixed;inset:0;z-index:90;background:rgba(10,47,80,.35)}
+.drawer-panel{position:absolute;right:0;top:0;bottom:0;width:min(380px,100%);background:var(--white);padding:calc(20px + env(safe-area-inset-top,0px)) 20px calc(20px + env(safe-area-inset-bottom,0px));overflow-y:auto;display:flex;flex-direction:column;gap:8px}
+.drawer-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.drawer details{border-bottom:1px solid var(--line)}
+.drawer summary{list-style:none;padding:14px 4px;font-weight:700;font-family:var(--display);color:var(--navy);display:flex;justify-content:space-between;cursor:pointer}
+.drawer summary::-webkit-details-marker{display:none}
+.drawer summary::after{content:"+";color:var(--teal);font-size:20px;line-height:1}
+.drawer details[open] summary::after{content:"–"}
+.drawer details ul{list-style:none;margin:0 0 12px;padding:0}
+.drawer details a{display:block;padding:8px 10px;text-decoration:none;border-radius:8px}
+.drawer details a:hover{background:var(--sky-50)}
+.drawer .plain{padding:14px 4px;font-weight:700;font-family:var(--display);color:var(--navy);text-decoration:none;border-bottom:1px solid var(--line)}
+
+/* ===== Hero carousel ===== */
+.hero{position:relative;background:linear-gradient(160deg,var(--sky-100) 0%,var(--white) 70%);overflow:hidden;border-bottom:1px solid var(--line)}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding-block:72px 64px;min-height:520px}
+.slides{position:relative;min-height:300px}
+.slide{position:absolute;inset:0;opacity:0;transform:translateY(12px);transition:opacity .6s,transform .6s;pointer-events:none}
+.slide.active{opacity:1;transform:none;pointer-events:auto;position:relative}
+.slide .tag{display:inline-block;background:var(--white);color:var(--teal);font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px;box-shadow:0 0 0 1px var(--line);margin-bottom:18px}
+.slide h1{font-size:clamp(36px,5.4vw,64px);font-weight:800;letter-spacing:-.02em}
+.slide h1 em{font-style:normal;color:var(--teal)}
+.slide p{color:var(--muted);font-size:18px;max-width:52ch;margin-block:18px 28px}
+.hero-ctrl{display:flex;align-items:center;gap:14px;margin-top:36px}
+.dots{display:flex;gap:8px}
+.dots button{width:14px;height:14px;border-radius:4px;border:0;background:var(--sky-200);padding:0;transition:background .2s,width .2s}
+.dots button[aria-current="true"]{background:var(--teal);width:36px}
+.hero-ctrl .icon-btn{width:36px;height:36px;background:var(--white);box-shadow:0 0 0 1px var(--line)}
+.challenge-card{background:var(--white);border-radius:20px;padding:28px;box-shadow:0 30px 60px -20px rgba(14,70,117,.25),0 0 0 1px var(--line);position:relative}
+.challenge-card .chip{position:absolute;top:-16px;right:24px;background:var(--navy);color:var(--lime);font-family:ui-monospace,Menlo,monospace;font-weight:700;border-radius:10px;padding:6px 12px;font-size:14px;border:3px solid var(--white)}
+.challenge-card h2{font-size:24px;margin-block:10px 8px}
+.challenge-card p{color:var(--muted);font-size:15px;margin-bottom:16px}
+.challenge-card textarea{width:100%;min-height:96px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;resize:vertical;background:var(--sky-50);color:var(--ink)}
+.challenge-card textarea:focus{outline:none;border-color:var(--teal);background:var(--white)}
+.prompts{display:flex;flex-wrap:wrap;gap:8px;margin-block:12px 18px}
+.prompts button{border:1px solid var(--line);background:var(--white);color:var(--navy);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
+.prompts button:hover{border-color:var(--teal);color:var(--teal)}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr;min-height:0;padding-block:48px}}
+
+/* ===== Sections ===== */
+section{padding-block:88px}
+@media (max-width:700px){section{padding-block:60px}}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(28px,3.6vw,42px);margin-top:12px}
+.sec-head p{color:var(--muted);max-width:56ch;margin-top:12px}
+.band{background:var(--sky-50);border-block:1px solid var(--line)}
+
+/* About */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.about h2{font-size:clamp(28px,3.6vw,42px);margin-block:12px 20px}
+.about p{color:var(--muted);font-size:17px;margin-bottom:14px;max-width:60ch}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pillar{background:var(--sky-50);border-radius:var(--r);padding:22px 18px;border:1px solid var(--line)}
+.pillar b{font-family:var(--display);color:var(--navy);display:block;margin-block:14px 6px;font-size:17px}
+.pillar span{color:var(--muted);font-size:14px;line-height:1.5;display:block}
+.pix{display:grid;grid-template-columns:repeat(3,10px);gap:3px}
+.pix i{width:10px;height:10px;border-radius:3px;background:var(--sky-200)}
+.pix i.on{background:var(--teal)}
+.pix i.nv{background:var(--navy)}
+@media (max-width:900px){.about{grid-template-columns:1fr}.pillars{grid-template-columns:1fr}}
+
+/* Services */
+.svc-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.svc-tabs button{border:1px solid var(--line);background:var(--white);border-radius:999px;padding:9px 16px;font-weight:600;color:var(--ink);font-size:14px}
+.svc-tabs button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.svc{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:12px;transition:border-color .2s,transform .2s,box-shadow .2s}
+.svc:hover{border-color:var(--sky-400);transform:translateY(-3px);box-shadow:0 20px 40px -24px rgba(14,70,117,.4)}
+.svc .ico{width:52px;height:52px;border-radius:14px;background:var(--sky-100);display:grid;place-items:center;color:var(--teal)}
+.svc h3{font-size:20px}
+.svc p{color:var(--muted);font-size:15px;flex:1}
+.svc .tags{display:flex;gap:6px;flex-wrap:wrap}
+.svc .tags span{font-size:12px;font-weight:600;color:var(--navy);background:var(--sky-50);border:1px solid var(--line);padding:3px 9px;border-radius:6px}
+@media (max-width:960px){.svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.svc-grid{grid-template-columns:1fr}}
+
+/* Case studies */
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{border:0;background:var(--white);box-shadow:inset 0 0 0 1px var(--line);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;color:var(--navy)}
+.filters button[aria-pressed="true"]{background:var(--teal);color:var(--white);box-shadow:none}
+.rail-wrap{position:relative}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(280px,1fr);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+@media (min-width:1000px){.rail{grid-auto-columns:calc((100% - 60px)/4)}}
+.case{scroll-snap-align:start;background:var(--white);border-radius:18px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.case .art{aspect-ratio:4/3;max-width:100%;position:relative}
+.case .art canvas{width:100%;height:100%;display:block}
+.case .body{padding:20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.case h3{font-size:17px;line-height:1.35}
+.case .inds{display:flex;gap:6px;flex-wrap:wrap}
+.case .inds span{font-size:12px;font-weight:700;color:var(--teal);background:var(--sky-100);padding:3px 9px;border-radius:6px}
+.case .link-arrow{margin-top:auto}
+.rail-nav{display:flex;gap:8px}
+.empty{color:var(--muted);padding:24px 0}
+
+/* Insights */
+.insights{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px}
+.feature{background:var(--navy);color:var(--white);border-radius:20px;padding:36px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;position:relative;overflow:hidden;min-height:360px}
+.feature h3{color:var(--white);font-size:clamp(24px,2.6vw,32px)}
+.feature p{color:var(--sky-200);max-width:48ch;margin-top:12px}
+.feature .meta{display:flex;gap:10px;align-items:center;font-size:13px;color:var(--sky-200)}
+.feature .meta b{background:var(--lime);color:var(--navy-900);padding:3px 9px;border-radius:6px;font-size:12px}
+.feature .btn{align-self:flex-start;background:var(--white);color:var(--navy)}
+.feature .grid-deco{position:absolute;right:-20px;bottom:-20px;display:grid;grid-template-columns:repeat(6,22px);gap:6px;opacity:.28}
+.feature .grid-deco i{width:22px;height:22px;border-radius:6px;background:var(--sky-400)}
+.ins-list{display:flex;flex-direction:column}
+.ins{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.ins:first-child{padding-top:0}
+.ins .date{font-family:var(--display);color:var(--teal);font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums}
+.ins .date small{display:block;font-size:12px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.ins .date span{font-size:26px}
+.ins h4{font-size:16px;color:var(--ink);line-height:1.4}
+.ins:hover h4{color:var(--teal)}
+.ins .kind{font-size:12px;color:var(--muted);margin-top:6px}
+@media (max-width:900px){.insights{grid-template-columns:1fr}}
+
+/* News */
+.news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.news article{border-top:3px solid var(--teal);padding-top:18px;display:flex;flex-direction:column;gap:10px}
+.news article:nth-child(2){border-color:var(--navy)}
+.news article:nth-child(3){border-color:var(--sky-400)}
+.news time{font-size:13px;color:var(--muted);font-weight:600}
+.news h3{font-size:18px;line-height:1.35}
+.news p{color:var(--muted);font-size:15px;flex:1}
+@media (max-width:860px){.news{grid-template-columns:1fr}}
+
+/* Stats */
+.stats{background:linear-gradient(135deg,var(--sky-100),var(--white));border-block:1px solid var(--line)}
+.stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.stat{padding:8px 0 0;border-left:3px solid var(--sky-200);padding-left:20px}
+.stat b{font-family:var(--display);font-size:clamp(38px,4.8vw,58px);color:var(--navy);font-weight:800;line-height:1;display:block;font-variant-numeric:tabular-nums}
+.stat b sup{color:var(--teal);font-size:.5em;vertical-align:.7em}
+.stat span{color:var(--muted);font-size:15px;display:block;margin-top:10px;max-width:24ch}
+@media (max-width:860px){.stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Partners */
+.partners{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.partner{border:1px solid var(--line);border-radius:14px;min-height:88px;display:grid;place-items:center;font-family:var(--display);font-weight:700;color:var(--navy);background:var(--white);text-align:center;padding:10px;transition:border-color .2s,color .2s}
+.partner small{display:block;font-family:var(--body);font-weight:500;font-size:12px;color:var(--muted)}
+.partner:hover{border-color:var(--teal);color:var(--teal)}
+@media (max-width:900px){.partners{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:480px){.partners{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* CTA duo */
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.cta{border-radius:22px;padding:40px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;position:relative;overflow:hidden}
+.cta h2{font-size:clamp(26px,3vw,34px)}
+.cta p{max-width:44ch}
+.cta.careers{background:var(--sky-100)}
+.cta.careers p{color:var(--muted)}
+.cta.contact{background:var(--teal);color:var(--white)}
+.cta.contact h2{color:var(--white)}
+.cta.contact .btn{background:var(--white);color:var(--navy)}
+.cta .jobs{display:flex;gap:8px;flex-wrap:wrap;margin-block:4px 8px}
+.cta .jobs span{background:var(--white);border-radius:8px;padding:5px 10px;font-size:13px;font-weight:600;color:var(--navy)}
+.cta .phone{font-family:var(--display);font-size:22px;font-weight:700;user-select:all}
+@media (max-width:860px){.duo{grid-template-columns:1fr}.cta{padding:28px}}
+
+/* Footer */
+footer{background:var(--sky-50);border-top:1px solid var(--line);padding-block:64px 28px;font-size:14px}
+.foot-top{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(4,minmax(0,1fr));gap:32px}
+.foot-top img{height:40px;width:auto}
+.foot-top p{color:var(--muted);margin-block:16px;max-width:34ch}
+.foot-top h4{font-size:14px;margin-bottom:12px}
+.foot-top ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.foot-top a{text-decoration:none;color:var(--ink)}
+.foot-top a:hover{color:var(--teal)}
+.social{display:flex;gap:8px}
+.social a{width:38px;height:38px;border-radius:10px;background:var(--white);border:1px solid var(--line);display:grid;place-items:center;color:var(--navy)}
+.social a:hover{background:var(--navy);color:var(--white)}
+.foot-bot{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted)}
+.foot-bot nav{display:flex;gap:18px;flex-wrap:wrap}
+.foot-bot a{text-decoration:none}
+.foot-bot a:hover{color:var(--navy)}
+@media (max-width:960px){.foot-top{grid-template-columns:repeat(2,minmax(0,1fr))}.foot-top>div:first-child{grid-column:1/-1}}
+
+/* Overlays */
+.overlay{position:fixed;inset:0;z-index:100;background:rgba(10,47,80,.45);display:flex;align-items:flex-start;justify-content:center;padding:calc(40px + env(safe-area-inset-top,0px)) 16px 24px;overflow-y:auto}
+.dialog{background:var(--white);border-radius:22px;width:min(760px,100%);padding:32px;position:relative;box-shadow:0 40px 80px -20px rgba(10,47,80,.4)}
+.dialog .close{position:absolute;top:16px;right:16px}
+.search-box{display:flex;align-items:center;gap:12px;border-bottom:2px solid var(--navy);padding-bottom:10px;margin-top:10px}
+.search-box input{flex:1;border:0;font:inherit;font-size:22px;font-family:var(--display);color:var(--navy);outline:none;min-width:0;background:transparent}
+.results{list-style:none;margin:18px 0 0;padding:0;max-height:50vh;overflow-y:auto}
+.results a{display:flex;justify-content:space-between;gap:12px;padding:12px 10px;border-radius:10px;text-decoration:none}
+.results a:hover,.results a:focus{background:var(--sky-50)}
+.results small{color:var(--teal);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.08em;white-space:nowrap}
+.popular{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.popular button{border:1px solid var(--line);background:var(--sky-50);border-radius:999px;padding:6px 12px;font-size:13px;color:var(--navy);font-weight:600}
+.contact-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;margin-top:8px}
+.contact-side{background:var(--sky-50);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:14px;align-self:start}
+.contact-side .big{font-family:var(--display);font-weight:700;color:var(--navy);font-size:20px;user-select:all;word-break:break-word}
+.contact-side small{color:var(--muted)}
+.copy{border:0;background:var(--white);border-radius:8px;padding:5px 10px;font-size:12px;font-weight:700;color:var(--teal);box-shadow:inset 0 0 0 1px var(--line);margin-left:6px}
+form.fm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fm .full{grid-column:1/-1}
+.fm label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700;color:var(--navy)}
+.fm input,.fm select,.fm textarea{border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit;font-size:15px;color:var(--ink);background:var(--white);width:100%}
+.fm input:focus,.fm select:focus,.fm textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px var(--sky-100)}
+.fm .phone-row{display:grid;grid-template-columns:110px minmax(0,1fr);gap:8px}
+.fm .consent{flex-direction:row;align-items:flex-start;gap:10px;font-weight:500;color:var(--muted);font-size:13px}
+.fm .consent input{width:18px;height:18px;margin-top:2px;flex:none}
+.fm .err{color:#b3261e;font-size:12px;font-weight:600;min-height:0}
+.thanks{text-align:center;padding:30px 10px}
+.thanks .pix{margin:0 auto 18px;grid-template-columns:repeat(3,14px)}
+.thanks .pix i{width:14px;height:14px}
+.thanks h3{font-size:26px;margin-bottom:10px}
+.thanks p{color:var(--muted)}
+@media (max-width:700px){.contact-grid,form.fm{grid-template-columns:1fr}.dialog{padding:24px 18px}}
+
+.cookie{position:fixed;left:16px;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:80;max-width:720px;margin:0 auto;background:var(--navy);color:var(--sky-100);border-radius:16px;padding:16px 18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;box-shadow:0 20px 40px rgba(10,47,80,.3);font-size:14px}
+.cookie p{flex:1;min-width:220px}
+.cookie .btn{padding:9px 16px}
+.cookie .btn-ghost{background:transparent;color:var(--white);box-shadow:inset 0 0 0 2px var(--sky-200)}
+.to-top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:70;background:var(--teal);color:var(--white)}
+.to-top:hover{background:var(--navy)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(24px + env(safe-area-inset-bottom,0px));background:var(--navy-900);color:var(--white);padding:10px 16px;border-radius:10px;z-index:120;font-size:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<!-- Utility bar -->
+<div class="utility">
+  <div class="wrap">
+    <a href="#newsroom">Newsroom</a>
+    <a href="#careers">Careers</a>
+    <a href="#" data-open="contact">Office locations</a>
+    <div class="region">
+      <button id="regionBtn" aria-expanded="false" aria-haspopup="true">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+        <span id="regionLabel">AU</span>
+        <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <ul id="regionMenu" hidden></ul>
+    </div>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="PixleSoft home"><img src="pixlesoft-logo.png" alt="PixleSoft"></a>
+    <nav class="main" aria-label="Main">
+      <ul id="mainNav"></ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" data-open="search" aria-label="Search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <a class="btn btn-primary btn-challenge" href="#challenge">Challenge us</a>
+      <button class="icon-btn burger" id="burger" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="megaHost"></div>
+</header>
+
+<main id="top">
+<!-- Hero -->
+<section class="hero" aria-roledescription="carousel" aria-label="Highlights" style="padding-block:0">
+  <canvas id="heroCanvas" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="slides" id="slides"></div>
+      <div class="hero-ctrl">
+        <button class="icon-btn" id="prev" aria-label="Previous slide"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m15 18-6-6 6-6"/></svg></button>
+        <div class="dots" id="dots"></div>
+        <button class="icon-btn" id="next" aria-label="Next slide"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m9 18 6-6-6-6"/></svg></button>
+        <button class="icon-btn" id="pause" aria-label="Pause slideshow"><svg id="pauseIco" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+      </div>
+    </div>
+    <div class="challenge-card" id="challenge">
+      <div class="chip">&lt;/&gt;</div>
+      <div class="eyebrow">Challenge us</div>
+      <h2>What challenge are you facing?</h2>
+      <p>Tell us the problem in a sentence. A PixleSoft specialist will come back with a first view within two business days.</p>
+      <label for="challengeText" class="eyebrow" style="position:absolute;left:-9999px">Your challenge</label>
+      <textarea id="challengeText" placeholder="e.g. Our customer portal is slow and hard to change">Our legacy claims system takes six weeks to ship a change.</textarea>
+      <div class="prompts" id="prompts"></div>
+      <button class="btn btn-navy" id="challengeGo">Send my challenge
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <div class="eyebrow">About us</div>
+      <h2>We build software people are glad to use.</h2>
+      <p>PixleSoft helps organisations get more value from technology. We advise on where to invest, build the applications and platforms that matter, and keep them running well.</p>
+      <p>Our teams work from Australia, the United Kingdom, the United States, Canada and Sri Lanka alongside clients across government, health, finance and logistics. Every engagement starts with the outcome, then works back to the code.</p>
+      <a class="link-arrow" href="#" data-open="contact">Meet the team <span>→</span></a>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><div class="pix"><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div><b>Advise</b><span>Strategy, architecture and roadmaps tied to measurable outcomes.</span></div>
+      <div class="pillar"><div class="pix"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="nv"></i><i class="on"></i><i></i><i class="on"></i><i></i></div><b>Transform</b><span>Modern apps, cloud platforms and data built by delivery squads.</span></div>
+      <div class="pillar"><div class="pix"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><b>Manage</b><span>24/7 managed services with SLAs you can read in one page.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Our services</div>
+        <h2>Business outcomes, delivered through technology</h2>
+      </div>
+      <a class="link-arrow" href="#services">All services <span>→</span></a>
+    </div>
+    <div class="svc-tabs" id="svcTabs" role="group" aria-label="Filter services"></div>
+    <div class="svc-grid" id="svcGrid"></div>
+  </div>
+</section>
+
+<!-- Case studies -->
+<section id="cases">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Case studies</div>
+        <h2>Work that shipped</h2>
+        <p>A selection of recent client projects. Filter by industry.</p>
+      </div>
+      <div class="rail-nav">
+        <button class="icon-btn" id="railPrev" aria-label="Scroll case studies left"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button class="icon-btn" id="railNext" aria-label="Scroll case studies right"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </div>
+    <div class="filters" id="caseFilters" style="margin-bottom:24px"></div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Case studies"></div>
+  </div>
+</section>
+
+<!-- Insights -->
+<section id="insights" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Insights</div>
+        <h2>Thinking from our practitioners</h2>
+      </div>
+      <a class="link-arrow" href="#insights">View all <span>→</span></a>
+    </div>
+    <div class="insights">
+      <article class="feature">
+        <div>
+          <div class="meta"><b>Playbook</b><span>12 min read</span></div>
+          <h3 style="margin-top:18px">The PixleSoft AI playbook: from pilot to payback</h3>
+          <p>Most AI pilots stall before production. This playbook sets out the six decisions that separate experiments from systems that pay for themselves.</p>
+        </div>
+        <a class="btn" href="#insights">Read the playbook →</a>
+        <div class="grid-deco" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </article>
+      <div class="ins-list" id="insList"></div>
+    </div>
+  </div>
+</section>
+
+<!-- News -->
+<section id="newsroom">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Latest news</div>
+        <h2>From the newsroom</h2>
+        <p>Company updates, partnerships and people news from PixleSoft.</p>
+      </div>
+      <a class="link-arrow" href="#newsroom">All news <span>→</span></a>
+    </div>
+    <div class="news">
+      <article><time datetime="2026-09-15">15 September 2026</time><h3>PixleSoft opens a delivery centre in Sydney</h3><p>Forty new roles across engineering, data and quality to support clients in New South Wales.</p><a class="link-arrow" href="#newsroom">Find out more <span>→</span></a></article>
+      <article><time datetime="2026-08-21">21 August 2026</time><h3>New low-code practice to speed up legacy modernisation</h3><p>A dedicated team to move paper-heavy workflows onto low-code platforms in weeks.</p><a class="link-arrow" href="#newsroom">Find out more <span>→</span></a></article>
+      <article><time datetime="2026-07-30">30 July 2026</time><h3>PixleSoft Academy welcomes its third graduate cohort</h3><p>Twenty-four graduates start a 12-week program in cloud, data and secure engineering.</p><a class="link-arrow" href="#newsroom">Find out more <span>→</span></a></article>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="stats" aria-label="PixleSoft in numbers">
+  <div class="wrap stat-grid">
+    <div class="stat"><b data-count="12">0</b><span>years delivering software for Australian organisations</span></div>
+    <div class="stat"><b><span data-count="350">0</span><sup>+</sup></b><span>engineers, designers and consultants</span></div>
+    <div class="stat"><b><span data-count="480">0</span><sup>+</sup></b><span>projects shipped to production</span></div>
+    <div class="stat"><b><span data-count="98">0</span><sup>%</sup></b><span>of managed-service SLAs met in the last 12 months</span></div>
+  </div>
+</section>
+
+<!-- Partners -->
+<section id="partners">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow">Meet our partners</div>
+        <h2>Certified on the platforms you already run</h2>
+      </div>
+      <a class="link-arrow" href="#partners">Partner programs <span>→</span></a>
+    </div>
+    <div class="partners">
+      <div class="partner"><div>Microsoft<small>Solutions Partner</small></div></div>
+      <div class="partner"><div>AWS<small>Advanced Tier</small></div></div>
+      <div class="partner"><div>Google Cloud<small>Partner</small></div></div>
+      <div class="partner"><div>Databricks<small>Consulting</small></div></div>
+      <div class="partner"><div>ServiceNow<small>Build Partner</small></div></div>
+      <div class="partner"><div>Salesforce<small>Consulting</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Careers + contact -->
+<section id="careers" style="padding-top:0">
+  <div class="wrap duo">
+    <div class="cta careers">
+      <div class="eyebrow">Careers</div>
+      <h2>Join a team that ships</h2>
+      <p>Our people build products used by millions of Australians every day. Come and do the best work of your career.</p>
+      <div class="jobs"><span>Senior .NET Engineer</span><span>Data Engineer</span><span>UX Designer</span><span>Graduate program</span></div>
+      <a class="btn btn-navy" href="#careers">See open roles →</a>
+    </div>
+    <div class="cta contact" id="contact">
+      <div class="eyebrow" style="color:var(--white)">Contact us</div>
+      <h2>Ready to make it happen?</h2>
+      <p>Call us or send a message and we'll get back to you within one business day.</p>
+      <div class="phone">1300 749 357</div>
+      <button class="btn" data-open="contact">Send us a message →</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <img src="pixlesoft-logo.png" alt="PixleSoft">
+        <p>Digital and technology services for organisations that want software to be a strength.</p>
+        <div class="social">
+          <a href="https://www.linkedin.com" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3zM10 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H10z"/></svg></a>
+          <a href="https://www.youtube.com" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.8 15V9l5.2 3Z"/></svg></a>
+          <a href="https://www.facebook.com" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v9h4v-9H17l.5-4h-4V9c0-.6.4-1 1-1Z"/></svg></a>
+          <a href="https://www.instagram.com" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        </div>
+      </div>
+      <div><h4>Services</h4><ul id="fServices"></ul></div>
+      <div><h4>Industries</h4><ul id="fIndustries"></ul></div>
+      <div><h4>About us</h4><ul>
+        <li><a href="#about">Overview</a></li><li><a href="#about">Leadership</a></li><li><a href="#about">Milestones</a></li><li><a href="#newsroom">Newsroom</a></li><li><a href="#about">Code of conduct</a></li><li><a href="#" data-open="contact">Regional presence</a></li></ul></div>
+      <div><h4>Careers</h4><ul>
+        <li><a href="#careers">Life at PixleSoft</a></li><li><a href="#careers">Career stories</a></li><li><a href="#careers">Job opportunities</a></li><li><a href="#insights">Insights</a></li><li><a href="#partners">Partners</a></li><li><a href="#" data-open="contact">Contact us</a></li></ul></div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 PixleSoft Pty Ltd. ABN placeholder.</span>
+      <nav aria-label="Legal"><a href="#">Terms of use</a><a href="#">Privacy policy</a><a href="#">Modern slavery statement</a><a href="#" id="cookieLink">Cookie policy</a></nav>
+    </div>
+  </div>
+</footer>
+
+<!-- Search overlay -->
+<div class="overlay" id="searchOverlay" hidden role="dialog" aria-modal="true" aria-label="Search">
+  <div class="dialog">
+    <button class="icon-btn close" data-close aria-label="Close search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="eyebrow">Search</div>
+    <h2 style="font-size:26px;margin-top:10px">What are you looking for?</h2>
+    <div class="search-box">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Try “cloud” or “healthcare”" autocomplete="off">
+    </div>
+    <div class="popular" id="popular"></div>
+    <ul class="results" id="results"></ul>
+  </div>
+</div>
+
+<!-- Contact overlay -->
+<div class="overlay" id="contactOverlay" hidden role="dialog" aria-modal="true" aria-label="Contact us">
+  <div class="dialog" style="width:min(920px,100%)">
+    <button class="icon-btn close" data-close aria-label="Close contact form"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="eyebrow">Contact us</div>
+    <h2 style="font-size:28px;margin-block:10px 20px">Let's talk</h2>
+    <div id="contactBody" class="contact-grid">
+      <aside class="contact-side">
+        <div><small>Call us</small><div class="big"><span id="phoneTxt">1300 749 357</span><button class="copy" data-copy="phoneTxt">Copy</button></div></div>
+        <div><small>Email us</small><div class="big" style="font-size:17px"><span id="mailTxt">hello@pixlesoft.com</span><button class="copy" data-copy="mailTxt">Copy</button></div></div>
+        <div><small>Offices</small>
+          <div style="margin-top:6px;display:grid;gap:8px;font-size:14px" id="offices"></div>
+        </div>
+        <small>We aim to reply within one business day. Include your contact details and the purpose of your enquiry so we can route it to the right team.</small>
+      </aside>
+      <form class="fm" id="contactForm" novalidate>
+        <label>First name<input id="fFirst" required autocomplete="given-name"></label>
+        <label>Last name<input id="fLast" required autocomplete="family-name"></label>
+        <label class="full">Work email<input id="fEmail" type="email" required autocomplete="email"></label>
+        <label>Company<input id="fCompany" autocomplete="organization"></label>
+        <label>Country
+          <select id="fCountry"></select>
+        </label>
+        <label class="full">Phone
+          <span class="phone-row"><select id="fCode" aria-label="Country code"></select><input id="fPhone" type="tel" autocomplete="tel-national" aria-label="Phone number"></span>
+        </label>
+        <label class="full">Purpose
+          <select id="fPurpose">
+            <option>Request for quotation / sales enquiry</option>
+            <option>General enquiry</option>
+            <option>Job enquiry</option>
+            <option>Feedback</option>
+          </select>
+        </label>
+        <label class="full">Message<textarea id="fMsg" rows="4" required></textarea></label>
+        <label class="full consent"><input type="checkbox" id="fConsent" required>I agree that PixleSoft may collect and use the personal information in this form to respond to my enquiry, in line with the PixleSoft Privacy Policy.</label>
+        <div class="full err" id="fErr" hidden></div>
+        <div class="full"><button class="btn btn-primary" type="submit">Send message</button></div>
+      </form>
+    </div>
+    <div class="thanks" id="thanks" hidden>
+      <div class="pix"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="nv"></i><i></i></div>
+      <h3>Thanks, we've got it</h3>
+      <p id="thanksMsg">A member of our team will be in touch within one business day.</p>
+      <button class="btn btn-ghost" data-close style="margin-top:20px">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile drawer -->
+<div class="drawer" id="drawer" hidden>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="drawer-top"><img src="pixlesoft-mark.png" alt="PixleSoft" style="height:40px"><button class="icon-btn" id="drawerClose" aria-label="Close menu"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div id="drawerNav"></div>
+    <a class="btn btn-primary" href="#challenge" style="margin-top:16px;justify-content:center" data-drawer-link>Challenge us</a>
+  </div>
+</div>
+
+<div class="cookie" id="cookie" hidden>
+  <p>We use cookies to understand how people use this site and to improve it. You can accept all cookies or keep only the essential ones.</p>
+  <button class="btn btn-ghost" id="cookieEss">Essential only</button>
+  <button class="btn btn-primary" id="cookieAll">Accept all</button>
+</div>
+<button class="icon-btn to-top" id="toTop" aria-label="Back to top" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><path d="m6 15 6-6 6 6"/></svg></button>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function toast(t){const el=$('#toast');el.textContent=t;el.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>el.hidden=true,2600)}
+
+/* ---------- Data ---------- */
+const ICONS={
+ advisory:'<path d="M12 3v4M5 8l2.5 2.5M19 8l-2.5 2.5"/><circle cx="12" cy="15" r="5"/>',
+ apps:'<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
+ cloud:'<path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18Z"/>',
+ cyber:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6Z"/><path d="m9 12 2 2 4-4"/>',
+ data:'<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>',
+ dx:'<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>',
+ innov:'<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.6.6 1 1.5 1 2.5h6c0-1 .4-1.9 1-2.5A6 6 0 0 0 12 3Z"/>',
+ managed:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>',
+ qa:'<path d="M9 11l2 2 4-4"/><rect x="3" y="3" width="18" height="18" rx="4"/>',
+ partner:'<circle cx="8" cy="8" r="3"/><circle cx="16" cy="16" r="3"/><path d="M10.5 10.5l3 3"/>'
+};
+const SERVICES=[
+ {n:'Advisory',i:'advisory',g:'Strategy',d:'Technology strategy, architecture reviews and investment roadmaps that tie spend to outcomes.',t:['Strategy','Architecture']},
+ {n:'Applications',i:'apps',g:'Build',d:'Enterprise-grade applications designed around your customers, from discovery to production.',t:['.NET','Java','Low-code']},
+ {n:'Cloud and Infrastructure',i:'cloud',g:'Build',d:'Migrate, modernise and run workloads across public, private and hybrid cloud.',t:['Migration','FinOps']},
+ {n:'Cyber Security',i:'cyber',g:'Run',d:'Assess, harden and monitor. Essential Eight uplift and a 24/7 security operations centre.',t:['Essential Eight','SOC']},
+ {n:'Data and AI',i:'data',g:'Build',d:'Treat data as fuel. Build platforms, governed models and AI that works in the enterprise.',t:['Lakehouse','GenAI']},
+ {n:'Digital Experience',i:'dx',g:'Build',d:'Seamless, customer-first digital services across web, mobile and assisted channels.',t:['UX','Mobile']},
+ {n:'Innovation',i:'innov',g:'Strategy',d:'Rapid prototyping labs to test new ideas with real users in weeks.',t:['Design sprints']},
+ {n:'Managed Services',i:'managed',g:'Run',d:'Application and infrastructure support with clear SLAs and continuous improvement.',t:['24/7','ITSM']},
+ {n:'Quality and Testing',i:'qa',g:'Run',d:'Automated, performance and accessibility testing embedded in your delivery pipeline.',t:['Automation','WCAG']},
+ {n:'Partner Solutions',i:'partner',g:'Strategy',d:'Certified delivery on Microsoft, AWS, Google Cloud and Databricks platforms.',t:['Microsoft','AWS']}
+];
+const INDUSTRIES=['Energy, Utilities and Resources','Financial Services','Healthcare','Public Sector','Transport and Logistics','Education'];
+const CASES=[
+ {h:'Automating compliance controls with AI for a national insurer',ind:['Financial Services'],seed:3},
+ {h:'Reimagining student engagement for a TAFE network',ind:['Education','Public Sector'],seed:7},
+ {h:'Cashless canteen payments for 180 schools',ind:['Education'],seed:11},
+ {h:'Computer-vision safety alerts on remote mine sites',ind:['Energy, Utilities and Resources'],seed:5},
+ {h:'A single patient-flow view across four hospitals',ind:['Healthcare'],seed:9},
+ {h:'Real-time freight tracking for a logistics operator',ind:['Transport and Logistics'],seed:2},
+ {h:'Multi-region disaster recovery for a data platform',ind:['Financial Services'],seed:13},
+ {h:'Digitising permit applications for a state agency',ind:['Public Sector'],seed:4}
+];
+const INSIGHTS=[
+ {d:'2026-09-24',h:'Stop calling datasets data products',k:'Article · Data'},
+ {d:'2026-08-28',h:'AI safety governance is now a board-level issue',k:'Article · AI'},
+ {d:'2026-07-02',h:'From data platforms to AI-powered innovation',k:'Article · Data, AI'},
+ {d:'2026-06-22',h:'Sovereign capability is more than a data centre',k:'Article · Cloud'},
+ {d:'2026-06-10',h:'Workforce is the strategy',k:'Article · Transformation'}
+];
+const REGIONS=[['AU','Australia','+61'],['UK','United Kingdom','+44'],['US','United States','+1'],['CA','Canada','+1'],['LK','Sri Lanka','+94']];
+const OFFICES=[['Australia','Level 12, Collins Street, Melbourne VIC'],['United Kingdom','Bishopsgate, London'],['United States','Broadway, New York, NY'],['Canada','Bay Street, Toronto, ON'],['Sri Lanka','Galle Road, Colombo 03']];
+const MENU=[
+ {k:'services',label:'Services',intro:'We help deliver business outcomes through technology.',items:SERVICES.map(s=>[s.n,'#services'])},
+ {k:'industries',label:'Industries',intro:'Deep domain teams for the sectors we serve.',items:INDUSTRIES.map(i=>[i,'#cases','ind:'+i])},
+ {k:'insights',label:'Insights',href:'#insights'},
+ {k:'partners',label:'Partners',href:'#partners'},
+ {k:'careers',label:'Careers',intro:'Build products used by millions of Australians.',items:[['Overview','#careers'],['Career stories','#careers'],['Job opportunities','#careers'],['Life at PixleSoft','#careers'],['Graduate program','#careers']]},
+ {k:'about',label:'About us',intro:'Our purpose, people and the way we work.',items:[['Overview','#about'],['Leadership','#about'],['Milestones','#about'],['Newsroom','#newsroom'],['Code of conduct','#about'],['Regional presence','#contact']]},
+ {k:'contact',label:'Contact us',href:'#',open:'contact'}
+];
+const svg=(p,s=24)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const chev='<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="m6 9 6 6 6-6"/></svg>';
+const linkAttrs=it=>`href="${it[1]}"${it[2]?` data-filter="${it[2].slice(4)}"`:''}`;
+
+/* ---------- Nav + mega menu ---------- */
+const nav=$('#mainNav'), host=$('#megaHost');
+MENU.forEach(m=>{
+  const li=document.createElement('li');
+  if(m.items){
+    li.innerHTML=`<button class="nav-btn" aria-expanded="false" data-mega="${m.k}">${m.label}${chev}</button>`;
+    const mg=document.createElement('div');mg.className='mega';mg.id='mega-'+m.k;mg.hidden=true;
+    mg.innerHTML=`<div class="wrap"><div class="mega-intro"><div class="eyebrow">${m.label}</div><h3>${m.label}</h3><p>${m.intro}</p><a class="link-arrow" href="${m.items[0][1]}">Overview <span>→</span></a></div><ul class="mega-links">${m.items.map(it=>`<li><a ${linkAttrs(it)}>${it[0]}</a></li>`).join('')}</ul></div>`;
+    host.appendChild(mg);
+  } else li.innerHTML=`<a class="nav-btn" href="${m.href}"${m.open?` data-open="${m.open}"`:''}>${m.label}</a>`;
+  nav.appendChild(li);
+});
+function closeMega(){$$('[data-mega]').forEach(b=>b.setAttribute('aria-expanded','false'));$$('.mega').forEach(m=>m.hidden=true)}
+$$('[data-mega]').forEach(b=>b.addEventListener('click',e=>{
+  e.stopPropagation();const open=b.getAttribute('aria-expanded')==='true';closeMega();
+  if(!open){b.setAttribute('aria-expanded','true');$('#mega-'+b.dataset.mega).hidden=false}
+}));
+host.addEventListener('click',e=>{if(e.target.closest('a'))closeMega()});
+document.addEventListener('click',e=>{if(!e.target.closest('header.site'))closeMega()});
+
+/* drawer */
+$('#drawerNav').innerHTML=MENU.map(m=>m.items?`<details><summary>${m.label}</summary><ul>${m.items.map(it=>`<li><a ${linkAttrs(it)} data-drawer-link>${it[0]}</a></li>`).join('')}</ul></details>`:`<a class="plain" href="${m.href}"${m.open?` data-open="${m.open}"`:''} data-drawer-link>${m.label}</a>`).join('');
+$('#burger').onclick=()=>{$('#drawer').hidden=false};
+$('#drawerClose').onclick=()=>{$('#drawer').hidden=true};
+$('#drawer').addEventListener('click',e=>{if(e.target.id==='drawer'||e.target.closest('[data-drawer-link]'))$('#drawer').hidden=true});
+
+/* region */
+const rm=$('#regionMenu');let region=store.get('ps-region');if(!REGIONS.some(r=>r[0]===region))region='AU';
+function drawRegion(){$('#regionLabel').textContent=region;rm.innerHTML=REGIONS.map(r=>`<li><button data-r="${r[0]}" aria-current="${r[0]===region}">${r[1]}<b>${r[0]}</b></button></li>`).join('')}
+drawRegion();
+$('#regionBtn').onclick=e=>{e.stopPropagation();rm.hidden=!rm.hidden;$('#regionBtn').setAttribute('aria-expanded',!rm.hidden)};
+rm.onclick=e=>{const b=e.target.closest('[data-r]');if(!b)return;region=b.dataset.r;store.set('ps-region',region);drawRegion();rm.hidden=true;toast('Region set to '+REGIONS.find(r=>r[0]===region)[1])};
+document.addEventListener('click',e=>{if(!e.target.closest('.region'))rm.hidden=true});
+
+/* ---------- Hero carousel ---------- */
+const SLIDES=[
+ {tag:'Challenge us',h:'What challenge are you <em>facing?</em>',p:'Bring us the hard problem. Our teams turn it into working software, measured against the outcome you care about.',cta:['Challenge us','#challenge']},
+ {tag:'Insights',h:'The PixleSoft <em>AI playbook</em>',p:'Six decisions that move AI from promising pilots to production systems with a clear return.',cta:['Read more','#insights']},
+ {tag:'Services',h:'Build software, <em>pixel by pixel</em>',p:'Advisory, applications, cloud, data and managed services from one accountable team.',cta:['Find out more','#services']},
+ {tag:'Healthcare',h:'Smarter healthcare for a <em>healthier future</em>',p:'Connected patient-flow platforms that give clinicians time back.',cta:['Find out more','#cases','Healthcare']},
+ {tag:'Transport and Logistics',h:'Moving freight with <em>real-time data</em>',p:'Live tracking and routing that keeps Australian supply chains on schedule.',cta:['Find out more','#cases','Transport and Logistics']}
+];
+const sl=$('#slides'),dots=$('#dots');let cur=0,timer=null,playing=!reduce;
+SLIDES.forEach((s,i)=>{
+  const d=document.createElement('div');d.className='slide'+(i===0?' active':'');d.setAttribute('role','group');d.setAttribute('aria-roledescription','slide');d.setAttribute('aria-label',`${i+1} of ${SLIDES.length}`);
+  d.innerHTML=`<span class="tag">${s.tag}</span><h1>${s.h}</h1><p>${s.p}</p><a class="btn btn-primary" href="${s.cta[1]}"${s.cta[2]?` data-filter="${s.cta[2]}"`:''}>${s.cta[0]} <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>`;
+  sl.appendChild(d);
+  const b=document.createElement('button');b.setAttribute('aria-label','Go to slide '+(i+1));b.setAttribute('aria-current',i===0);b.onclick=()=>{go(i);restart()};dots.appendChild(b);
+});
+function go(i){cur=(i+SLIDES.length)%SLIDES.length;$$('.slide').forEach((s,j)=>s.classList.toggle('active',j===cur));$$('#dots button').forEach((b,j)=>b.setAttribute('aria-current',j===cur))}
+function restart(){clearInterval(timer);if(playing)timer=setInterval(()=>go(cur+1),6500)}
+$('#prev').onclick=()=>{go(cur-1);restart()};$('#next').onclick=()=>{go(cur+1);restart()};
+$('#pause').onclick=()=>{playing=!playing;$('#pause').setAttribute('aria-label',playing?'Pause slideshow':'Play slideshow');$('#pauseIco').innerHTML=playing?'<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>':'<path d="M7 4v16l13-8Z"/>';restart()};
+restart();
+
+/* hero pixel field */
+const cv=$('#heroCanvas'),cx=cv.getContext('2d');let tiles=[];
+function sizeHero(){const r=cv.getBoundingClientRect(),dpr=devicePixelRatio||1;cv.width=r.width*dpr;cv.height=r.height*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+  tiles=[];const s=26,g=8,cols=Math.ceil(r.width/(s+g)),rows=Math.ceil(r.height/(s+g));
+  for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){const fx=x/cols;if(fx<.5&&r.width>900)continue;tiles.push({x:x*(s+g),y:y*(s+g),s,p:Math.random()*6.28,k:Math.random()})}
+  drawHero(0)}
+function rr(x,y,w,h,r){cx.beginPath();cx.roundRect?cx.roundRect(x,y,w,h,r):cx.rect(x,y,w,h)}
+function drawHero(t){const r=cv.getBoundingClientRect();cx.clearRect(0,0,r.width,r.height);
+  for(const q of tiles){const fx=q.x/r.width;let a=(Math.sin(t/1400+q.p)+1)/2*.35*(fx*1.2)+.04;
+    cx.fillStyle=q.k>.93?`rgba(14,70,117,${a})`:q.k>.6?`rgba(22,147,137,${a})`:`rgba(95,179,226,${a})`;rr(q.x,q.y,q.s,q.s,7);cx.fill()}}
+sizeHero();addEventListener('resize',sizeHero);
+if(!reduce){(function loop(t){drawHero(t);requestAnimationFrame(loop)})(0)}
+
+/* challenge */
+const PROMPTS=['Modernise a legacy system','Move to the cloud','Get value from our data','Improve cyber posture'];
+$('#prompts').innerHTML=PROMPTS.map(p=>`<button type="button">${p}</button>`).join('');
+$('#prompts').onclick=e=>{const b=e.target.closest('button');if(b){$('#challengeText').value='We want to '+b.textContent.toLowerCase()+'.';$('#challengeText').focus()}};
+$('#challengeGo').onclick=()=>{openContact($('#challengeText').value.trim(),'Request for quotation / sales enquiry')};
+
+/* ---------- Services ---------- */
+const groups=['All','Strategy','Build','Run'];let sg='All';
+function drawSvc(){
+  $('#svcTabs').innerHTML=groups.map(g=>`<button aria-pressed="${g===sg}" data-g="${g}">${g==='All'?'All services':g}</button>`).join('');
+  $('#svcGrid').innerHTML=SERVICES.filter(s=>sg==='All'||s.g===sg).map(s=>`<article class="svc"><div class="ico">${svg(ICONS[s.i],26)}</div><h3>${s.n}</h3><p>${s.d}</p><div class="tags">${s.t.map(x=>`<span>${x}</span>`).join('')}</div><a class="link-arrow" href="#" data-open="contact" data-svc="${s.n}">Find out more <span>→</span></a></article>`).join('');
+}
+$('#svcTabs').onclick=e=>{const b=e.target.closest('[data-g]');if(b){sg=b.dataset.g;drawSvc()}};
+drawSvc();
+
+/* ---------- Case studies ---------- */
+let cf='All';
+function artFor(c,seed){const r=c.getBoundingClientRect(),dpr=devicePixelRatio||1;c.width=r.width*dpr;c.height=r.height*dpr;const g=c.getContext('2d');g.setTransform(dpr,0,0,dpr,0,0);
+  let s=seed*9301+49297;const rnd=()=>(s=(s*9301+49297)%233280)/233280;
+  const grd=g.createLinearGradient(0,0,r.width,r.height);grd.addColorStop(0,'#e6f3fb');grd.addColorStop(1,'#cfe7f6');g.fillStyle=grd;g.fillRect(0,0,r.width,r.height);
+  const n=8,sz=r.width/n;const cxs=rnd()*n,cys=rnd()*n*.75;
+  for(let y=0;y<Math.ceil(r.height/sz);y++)for(let x=0;x<n;x++){const d=Math.hypot(x-cxs,y-cys);const p=Math.max(0,1-d/5)+rnd()*.25;if(p<.35)continue;
+    g.fillStyle=p>.95?'#0e4675':p>.6?'#169389':'#5fb3e2';g.globalAlpha=Math.min(1,p);g.beginPath();g.roundRect?g.roundRect(x*sz+4,y*sz+4,sz-8,sz-8,6):g.rect(x*sz+4,y*sz+4,sz-8,sz-8);g.fill()}
+  g.globalAlpha=1}
+function drawCases(){
+  const inds=['All',...INDUSTRIES];
+  $('#caseFilters').innerHTML=inds.map(i=>`<button aria-pressed="${i===cf}" data-i="${i}">${i}</button>`).join('');
+  const list=CASES.filter(c=>cf==='All'||c.ind.includes(cf));
+  $('#rail').innerHTML=list.length?list.map(c=>`<article class="case"><div class="art"><canvas data-seed="${c.seed}" aria-hidden="true"></canvas></div><div class="body"><div class="inds">${c.ind.map(i=>`<span>${i}</span>`).join('')}</div><h3>${c.h}</h3><a class="link-arrow" href="#cases">Read more <span>→</span></a></div></article>`).join(''):`<p class="empty">No case studies in this industry yet.</p>`;
+  $$('#rail canvas').forEach(c=>artFor(c,+c.dataset.seed));$('#rail').scrollLeft=0;
+}
+$('#caseFilters').onclick=e=>{const b=e.target.closest('[data-i]');if(b){cf=b.dataset.i;drawCases()}};
+$('#railPrev').onclick=()=>$('#rail').scrollBy({left:-320,behavior:'smooth'});
+$('#railNext').onclick=()=>$('#rail').scrollBy({left:320,behavior:'smooth'});
+drawCases();addEventListener('resize',()=>$$('#rail canvas').forEach(c=>artFor(c,+c.dataset.seed)));
+document.addEventListener('click',e=>{const a=e.target.closest('[data-filter]');if(a){cf=a.dataset.filter;drawCases()}});
+
+/* ---------- Insights ---------- */
+const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+$('#insList').innerHTML=INSIGHTS.map(i=>{const d=new Date(i.d+'T00:00');return `<a class="ins" href="#insights"><div class="date"><small>${M[d.getMonth()]}</small><span>${String(d.getDate()).padStart(2,'0')}</span></div><div><h4>${i.h}</h4><div class="kind">${i.k}</div></div></a>`}).join('');
+
+/* ---------- Stats counter ---------- */
+const counters=$$('[data-count]');
+function runCount(el){const end=+el.dataset.count;if(reduce){el.textContent=end;return}const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1400);el.textContent=Math.round(end*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}
+counters.forEach(el=>el.textContent=el.dataset.count);
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){runCount(e.target);io.unobserve(e.target)}}),{threshold:.6});counters.forEach(c=>io.observe(c))}
+
+/* ---------- Footer lists ---------- */
+$('#fServices').innerHTML=SERVICES.slice(0,7).map(s=>`<li><a href="#services">${s.n}</a></li>`).join('');
+$('#fIndustries').innerHTML=INDUSTRIES.map(i=>`<li><a href="#cases" data-filter="${i}">${i}</a></li>`).join('');
+
+/* ---------- Overlays ---------- */
+let lastFocus=null;
+function openOv(id){lastFocus=document.activeElement;closeMega();$('#drawer').hidden=true;$(id).hidden=false;document.body.style.overflow='hidden';const f=$(id).querySelector('input,textarea,button');f&&setTimeout(()=>f.focus(),30)}
+function closeOv(){$$('.overlay').forEach(o=>o.hidden=true);document.body.style.overflow='';lastFocus&&lastFocus.focus&&lastFocus.focus()}
+$$('.overlay').forEach(o=>o.addEventListener('click',e=>{if(e.target===o||e.target.closest('[data-close]'))closeOv()}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeOv();closeMega();rm.hidden=true;$('#drawer').hidden=true}
+  if((e.key==='/'&&!e.target.closest('input,textarea,select'))){e.preventDefault();openOv('#searchOverlay')}});
+document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(!o)return;e.preventDefault();
+  if(o.dataset.open==='search')openOv('#searchOverlay');else openContact(o.dataset.svc?`I'd like to know more about ${o.dataset.svc}.`:'',o.dataset.svc?'Request for quotation / sales enquiry':null)});
+
+/* search */
+const INDEX=[...SERVICES.map(s=>({t:s.n,c:'Service',h:'#services',x:s.d})),...INDUSTRIES.map(i=>({t:i,c:'Industry',h:'#cases',f:i})),...CASES.map(c=>({t:c.h,c:'Case study',h:'#cases',x:c.ind.join(' ')})),...INSIGHTS.map(i=>({t:i.h,c:'Insight',h:'#insights',x:i.k})),{t:'Careers and open roles',c:'Careers',h:'#careers'},{t:'Contact us',c:'Contact',h:'#',o:1},{t:'Newsroom',c:'News',h:'#newsroom'},{t:'Partners',c:'Partners',h:'#partners'}];
+const POP=['Cloud','Healthcare','AI','Cyber','Careers'];
+$('#popular').innerHTML='<span style="font-size:13px;color:var(--muted);align-self:center">Popular:</span>'+POP.map(p=>`<button type="button">${p}</button>`).join('');
+$('#popular').onclick=e=>{const b=e.target.closest('button');if(b){$('#searchInput').value=b.textContent;doSearch()}};
+function doSearch(){const q=$('#searchInput').value.trim().toLowerCase();const r=q?INDEX.filter(i=>(i.t+' '+(i.x||'')+' '+i.c).toLowerCase().includes(q)).slice(0,10):[];
+  $('#results').innerHTML=q?(r.length?r.map(i=>`<li><a href="${i.h}" ${i.f?`data-filter="${i.f}"`:''} ${i.o?'data-open="contact"':''} data-res><span>${i.t}</span><small>${i.c}</small></a></li>`).join(''):`<li style="padding:12px 10px;color:var(--muted)">No results for “${q.replace(/</g,'&lt;')}”. Try a service or industry name.</li>`):''}
+$('#searchInput').addEventListener('input',doSearch);
+$('#results').addEventListener('click',e=>{const a=e.target.closest('[data-res]');if(a&&!a.dataset.open)closeOv()});
+
+/* contact */
+$('#offices').innerHTML=OFFICES.map(o=>`<div><b style="color:var(--navy)">${o[0]}</b><br><span style="color:var(--muted)">${o[1]}</span></div>`).join('');
+$('#fCountry').innerHTML=REGIONS.map(r=>`<option value="${r[0]}">${r[1]}</option>`).join('');
+$('#fCode').innerHTML=REGIONS.map(r=>`<option value="${r[0]}">${r[0]} ${r[2]}</option>`).join('');
+$('#fCountry').onchange=()=>{$('#fCode').value=$('#fCountry').value};
+function openContact(msg,purpose){$('#contactBody').hidden=false;$('#thanks').hidden=true;$('#fErr').hidden=true;
+  $('#fCountry').value=region;$('#fCode').value=region;
+  if(msg)$('#fMsg').value=msg;if(purpose)$('#fPurpose').value=purpose;openOv('#contactOverlay')}
+$('#contactForm').addEventListener('submit',e=>{e.preventDefault();
+  const miss=[];if(!$('#fFirst').value.trim())miss.push('first name');if(!$('#fLast').value.trim())miss.push('last name');
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test($('#fEmail').value))miss.push('a valid work email');if(!$('#fMsg').value.trim())miss.push('a message');
+  const err=$('#fErr');
+  if(miss.length){err.textContent='Please add '+miss.join(', ')+'.';err.hidden=false;return}
+  if(!$('#fConsent').checked){err.textContent='Please tick the privacy consent box to send your message.';err.hidden=false;return}
+  err.hidden=true;$('#thanksMsg').textContent=`Thanks ${$('#fFirst').value.trim()}. This form is a demo, so nothing was sent yet. Once connected, a member of our team will reply to ${$('#fEmail').value} within one business day.`;
+  $('#contactBody').hidden=true;$('#thanks').hidden=false;$('#contactForm').reset()});
+$$('[data-copy]').forEach(b=>b.onclick=()=>{const t=$('#'+b.dataset.copy).textContent;const done=()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1500)};
+  try{navigator.clipboard.writeText(t).then(done,()=>{sel(b)})}catch(e){sel(b)}});
+function sel(b){const r=document.createRange();r.selectNodeContents($('#'+b.dataset.copy));const s=getSelection();s.removeAllRanges();s.addRange(r)}
+
+/* cookie + top */
+if(!store.get('ps-cookie'))$('#cookie').hidden=false;
+$('#cookieAll').onclick=()=>{store.set('ps-cookie','all');$('#cookie').hidden=true;toast('Cookie preferences saved')};
+$('#cookieEss').onclick=()=>{store.set('ps-cookie','ess');$('#cookie').hidden=true;toast('Only essential cookies will be used')};
+$('#cookieLink').onclick=e=>{e.preventDefault();$('#cookie').hidden=false};
+addEventListener('scroll',()=>{$('#toTop').hidden=scrollY<600},{passive:true});
+$('#toTop').onclick=()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+})();
+</script>
+</body>
+</html>

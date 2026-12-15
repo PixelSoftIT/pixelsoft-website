@@ -1,0 +1,16 @@
+# Render Blueprint: free static site for www.pixlesoft.com (service and repo keep the name pixelsoft-website)
+services:
+  - type: web
+    name: pixelsoft-website
+    runtime: static
+    buildCommand: echo "No build step - plain HTML"
+    staticPublishPath: .
+    domains:
+      - www.pixlesoft.com
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /*.png
+        name: Cache-Control
+        value: public, max-age=604800
